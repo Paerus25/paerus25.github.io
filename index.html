@@ -1,149 +1,38 @@
 
-<!DOCTYPE html>
-<html lang="id">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Fadli Learning | Road to ITB</title>
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#142b55"><title>Fadli Learning V3</title>
 <style>
-*{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#f3f6fc;color:#172033}
-header{background:linear-gradient(135deg,#102d68,#2464c9);color:white;padding:30px 20px;border-radius:0 0 24px 24px}
-header small{color:#c8d9ff;letter-spacing:2px}
-header h1{font-size:30px;margin:12px 0}
-header p{color:#dce7ff}
-main{max-width:850px;margin:auto;padding:18px}
-.card{background:white;padding:18px;border-radius:16px;margin:15px 0;box-shadow:0 3px 12px #1720330b}
-h2{font-size:19px;margin-top:0}
-.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
-.stat{background:#edf3ff;padding:15px;border-radius:12px}
-.stat strong{display:block;font-size:23px;color:#2457b8}
-table{width:100%;border-collapse:collapse;font-size:14px}
-td,th{text-align:left;padding:11px 7px;border-bottom:1px solid #e8edf5}
-th{color:#64748b}
-.subjects{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
-.subject{background:#edf3ff;padding:14px;border-radius:12px}
-.subject b{color:#2457b8}
-label{display:flex;gap:10px;margin:14px 0;align-items:center}
-input{width:18px;height:18px;accent-color:#16845b}
-.progress{height:10px;background:#e5eaf2;border-radius:20px;overflow:hidden}
-.bar{height:100%;width:0;background:#16845b;transition:.3s}
-button{padding:10px 15px;border:0;border-radius:9px;background:#2457b8;color:white}
-footer{text-align:center;color:#718096;padding:25px;font-size:13px}
-@media(max-width:500px){header h1{font-size:25px}.subjects{grid-template-columns:1fr}td,th{font-size:12px}}
-</style>
-</head>
-<body>
-
-<header>
-<small>PERSONAL LEARNING DASHBOARD</small>
-<h1>FADLI LEARNING</h1>
-<p>Road to ITB Teknik Elektro</p>
-<p><b>Belajar, Berkarya, Bermanfaat.</b></p>
-</header>
-
-<main>
-<section class="card">
-<h2>Selamat datang, Fadli!</h2>
-<p>Selamat datang di ruang belajar pribadimu. Gunakan waktu liburan untuk membangun fondasi ilmu menuju Teknik Elektro ITB.</p>
-<div class="stats">
-<div class="stat"><strong>01</strong>Target: ITB</div>
-<div class="stat"><strong>4</strong>Fokus pelajaran</div>
-</div>
-</section>
-
-<section class="card">
-<h2>Jadwal belajar harian</h2>
-<table>
-<tr><th>Waktu</th><th>Kegiatan</th></tr>
-<tr><td>05.30–06.00</td><td>Persiapan dan ibadah</td></tr>
-<tr><td>06.00–07.00</td><td>Pelajaran sesi 1</td></tr>
-<tr><td>07.00–07.30</td><td>Sarapan</td></tr>
-<tr><td>07.30–08.30</td><td>Pelajaran sesi 2</td></tr>
-<tr><td>08.30–09.00</td><td>Istirahat</td></tr>
-<tr><td>09.00–10.00</td><td>Pelajaran sesi 3</td></tr>
-<tr><td>10.00–10.30</td><td>Istirahat</td></tr>
-<tr><td>10.30–11.00</td><td>Latihan soal</td></tr>
-<tr><td>13.00–14.00</td><td>Praktik elektronika</td></tr>
-<tr><td>19.00–19.30</td><td>Mengulang materi</td></tr>
-</table>
-</section>
-
-<section class="card">
-<h2>Jadwal mingguan</h2>
-<table>
-<tr><th>Hari</th><th>Sesi 1</th><th>Sesi 2</th><th>Sesi 3</th></tr>
-<tr><td>Senin</td><td>Matematika</td><td>Fisika</td><td>Inggris</td></tr>
-<tr><td>Selasa</td><td>Matematika</td><td>Kimia</td><td>Elektronika</td></tr>
-<tr><td>Rabu</td><td>Fisika</td><td>Matematika</td><td>Informatika</td></tr>
-<tr><td>Kamis</td><td>Matematika</td><td>Fisika</td><td>Inggris</td></tr>
-<tr><td>Jumat</td><td>Kimia</td><td>Matematika</td><td>Elektronika</td></tr>
-<tr><td>Sabtu</td><td>Fisika</td><td>Latihan soal</td><td>Evaluasi</td></tr>
-<tr><td>Minggu</td><td colspan="3">Istirahat dan persiapan minggu baru</td></tr>
-</table>
-</section>
-
-<section class="card">
-<h2>Bidang pembelajaran</h2>
-<div class="subjects">
-<div class="subject">📐<br><b>Matematika</b><p>Aljabar, eksponen, akar, fungsi, trigonometri.</p></div>
-<div class="subject">⚛️<br><b>Fisika</b><p>Gerak, gaya, energi, listrik dan rangkaian.</p></div>
-<div class="subject">🧪<br><b>Kimia</b><p>Atom, unsur, tabel periodik, ikatan kimia.</p></div>
-<div class="subject">⚡<br><b>Elektronika</b><p>Resistor, kapasitor, Hukum Ohm dan multimeter.</p></div>
-</div>
-</section>
-
-<section class="card">
-<h2>Target mingguan</h2>
-<p id="count">0 dari 7 target selesai</p>
-<div class="progress"><div class="bar" id="bar"></div></div>
-<div id="tasks">
-<label><input type="checkbox"> Matematika: 15 soal</label>
-<label><input type="checkbox"> Fisika: 10 soal</label>
-<label><input type="checkbox"> Mempelajari satu materi Kimia</label>
-<label><input type="checkbox"> Mempelajari satu materi Elektronika</label>
-<label><input type="checkbox"> Membaca Bahasa Inggris dua kali</label>
-<label><input type="checkbox"> Memperbaiki soal yang salah</label>
-<label><input type="checkbox"> Evaluasi mingguan</label>
-</div>
-<button onclick="resetTasks()">Reset target</button>
-</section>
-
-<section class="card">
-<h2>Prinsip belajar</h2>
-<ul>
-<li>Utamakan memahami konsep.</li>
-<li>Latihan soal secara rutin.</li>
-<li>Catat materi yang belum dipahami.</li>
-<li>Jaga kesehatan dan waktu istirahat.</li>
-<li>Konsisten setiap hari.</li>
-</ul>
-</section>
-</main>
-
-<footer>
-FADLI LEARNING © 2026<br>
-Road to ITB Teknik Elektro
-</footer>
-
+*{box-sizing:border-box}body{margin:0;background:#f3f6fc;color:#17243b;font:15px Arial,sans-serif;line-height:1.5}header{background:linear-gradient(135deg,#10234a,#2867bd);color:white;padding:28px 20px 34px;border-radius:0 0 25px 25px}header>div,main{max-width:950px;margin:auto}header small{letter-spacing:2px;color:#cbdcff}header h1{font-size:32px;margin:10px 0 3px}header p{color:#dbe8ff;margin:4px 0}main{padding:14px}.nav{display:flex;gap:8px;overflow:auto;padding:10px 0 14px}.nav a{white-space:nowrap;text-decoration:none;background:white;color:#2459aa;padding:10px 13px;border-radius:10px;font-size:13px}.card{background:white;border:1px solid #e7edf5;border-radius:17px;padding:18px;margin-bottom:14px;box-shadow:0 4px 18px #152c5008}h2{font-size:19px;margin:0 0 13px}h3{font-size:15px;margin:15px 0 8px}.muted{color:#718096;font-size:13px}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.stat{background:#edf3ff;border-radius:13px;padding:14px}.stat b{display:block;font-size:25px;color:#2459aa;margin:5px 0}.stat span{font-size:12px;color:#68758a}button{border:0;border-radius:10px;padding:11px 14px;background:#3478db;color:white;font-weight:bold;cursor:pointer;margin:3px}button.secondary{background:#eaf0fa;color:#2459aa}button.danger{background:#fff0ef;color:#bd4944}input,select,textarea{width:100%;padding:11px;border:1px solid #dce3ed;border-radius:10px;margin:5px 0 12px;font:inherit}label{font-size:13px;font-weight:bold;display:block}table{width:100%;border-collapse:collapse;font-size:13px}td,th{text-align:left;padding:10px 6px;border-bottom:1px solid #edf0f5}th{color:#718096}.barbg{height:10px;background:#e8edf5;border-radius:20px;overflow:hidden;margin:10px 0}.bar{height:100%;background:#15966b;width:0}.item{padding:12px;background:#f4f7fc;border-radius:11px;margin:8px 0}.item small{display:block;color:#718096}.task{padding:10px 0;border-bottom:1px solid #edf0f5;display:flex;gap:10px;align-items:center}.task input{width:18px;margin:0}.task.done span{text-decoration:line-through;color:#8993a3}.subject-row{display:grid;grid-template-columns:100px 1fr 42px;gap:8px;align-items:center;font-size:13px;margin:9px 0}footer{text-align:center;padding:22px;color:#78869a;font-size:12px}@media(min-width:700px){.grid{grid-template-columns:repeat(4,1fr)}}@media print{button,.nav{display:none}}
+</style></head><body>
+<header><div><small>PERSONAL STUDY DASHBOARD</small><h1>FADLI LEARNING</h1><p>Road to ITB · Teknik Elektro</p><b>Belajar, Berkarya, Bermanfaat.</b></div></header>
+<main><nav class="nav"><a href="#dashboard">Dashboard</a><a href="#jadwal">Jadwal</a><a href="#alarm">Alarm</a><a href="#rekap">Rekap</a><a href="#catatan">Catatan</a></nav>
+<section class="card" id="dashboard"><h2>Dashboard belajar</h2><p id="today" class="muted"></p><div class="grid"><div class="stat">📚<b id="countLogs">0</b><span>Catatan belajar</span></div><div class="stat">⏱️<b id="totalHours">0 jam</b><span>Total waktu belajar</span></div><div class="stat">🎯<b id="goalPercent">0%</b><span>Target mingguan</span></div><div class="stat">📅<b id="activeDays">0</b><span>Hari aktif minggu ini</span></div></div></section>
+<section class="card" id="jadwal"><h2>Jadwal belajar liburan</h2><p class="muted">Pagi untuk belajar utama. Sesuaikan jika ada kegiatan keluarga, mengantar paket, atau latihan basket.</p><table><tr><th>Waktu</th><th>Kegiatan</th></tr><tr><td>05.30–06.00</td><td>Bangun, ibadah, persiapan</td></tr><tr><td>06.00–07.00</td><td>Pelajaran sesi 1</td></tr><tr><td>07.00–07.30</td><td>Sarapan dan istirahat</td></tr><tr><td>07.30–08.30</td><td>Pelajaran sesi 2</td></tr><tr><td>08.30–09.00</td><td>Istirahat</td></tr><tr><td>09.00–10.00</td><td>Pelajaran sesi 3</td></tr><tr><td>10.00–10.30</td><td>Istirahat</td></tr><tr><td>10.30–11.00</td><td>Latihan soal dan rangkuman</td></tr><tr><td>13.00–14.00</td><td>Praktik elektronika tegangan rendah / tugas</td></tr><tr><td>19.00–19.30</td><td>Mengulang catatan (opsional)</td></tr></table><h3>Pembagian pelajaran mingguan</h3><table><tr><th>Hari</th><th>06.00</th><th>07.30</th><th>09.00</th></tr><tr><td>Senin</td><td>Matematika</td><td>Fisika</td><td>Inggris</td></tr><tr><td>Selasa</td><td>Matematika</td><td>Kimia</td><td>Elektronika</td></tr><tr><td>Rabu</td><td>Fisika</td><td>Matematika</td><td>Informatika</td></tr><tr><td>Kamis</td><td>Matematika</td><td>Fisika</td><td>Inggris</td></tr><tr><td>Jumat</td><td>Kimia</td><td>Matematika</td><td>Elektronika</td></tr><tr><td>Sabtu</td><td>Fisika</td><td>Latihan</td><td>Evaluasi</td></tr><tr><td>Minggu</td><td colspan="3">Istirahat dan persiapan minggu baru</td></tr></table></section>
+<section class="card" id="alarm"><h2>⏰ Alarm dan pengingat</h2><p class="muted">Agar alarm berbunyi, biarkan halaman terbuka. Browser/HP dapat membatasi alarm saat halaman berjalan di latar belakang.</p><label>Nama pengingat</label><input id="alarmName" placeholder="Contoh: Mulai belajar Matematika"><label>Waktu alarm</label><input id="alarmTime" type="time"><button onclick="addAlarm()">Tambah alarm</button><button class="secondary" onclick="enableNotifications()">Izinkan notifikasi</button><div id="alarmList"></div><p id="alarmStatus" class="muted">Notifikasi memerlukan izin browser.</p></section>
+<section class="card" id="rekap"><h2>📊 Rekap perkembangan</h2><div class="grid"><div class="stat">Minggu ini<b id="weekHours">0 jam</b><span>Waktu belajar</span></div><div class="stat">Bulan ini<b id="monthHours">0 jam</b><span>Waktu belajar</span></div></div><h3>Waktu belajar per mata pelajaran</h3><div id="subjectBars"></div><button class="secondary" onclick="exportCSV()">Unduh rekap CSV</button></section>
+<section class="card" id="catatan"><h2>📝 Catatan kegiatan belajar</h2><label>Tanggal</label><input id="studyDate" type="date"><label>Mata pelajaran</label><select id="subject"><option>Matematika</option><option>Fisika</option><option>Kimia</option><option>Elektronika</option><option>Bahasa Inggris</option><option>Informatika</option></select><label>Materi</label><input id="topic" placeholder="Contoh: Eksponen"><label>Durasi (menit)</label><input id="duration" type="number" min="1" placeholder="Contoh: 60"><label>Catatan hasil belajar</label><textarea id="note" rows="3" placeholder="Apa yang sudah dipahami atau masih sulit?"></textarea><button onclick="saveStudy()">Simpan kegiatan</button><h3>Riwayat belajar</h3><div id="history"></div></section>
+<section class="card"><h2>Target mingguan</h2><div id="tasks"><label class="task"><input type="checkbox"><span>Latihan 15 soal Matematika</span></label><label class="task"><input type="checkbox"><span>Latihan 10 soal Fisika</span></label><label class="task"><input type="checkbox"><span>Mempelajari satu materi Kimia</span></label><label class="task"><input type="checkbox"><span>Mempelajari satu materi Elektronika</span></label><label class="task"><input type="checkbox"><span>Latihan Bahasa Inggris dua kali</span></label><label class="task"><input type="checkbox"><span>Memperbaiki soal yang salah</span></label><label class="task"><input type="checkbox"><span>Evaluasi akhir minggu</span></label></div><div class="barbg"><div class="bar" id="taskBar"></div></div><p id="taskCount" class="muted">0 dari 7 target selesai</p><button class="secondary" onclick="resetTasks()">Reset target minggu ini</button></section>
+<footer>FADLI LEARNING V3 · ROAD TO ITB TEKNIK ELEKTRO</footer></main>
 <script>
-const checks=document.querySelectorAll('#tasks input');
-function update(){
-let done=0;
-checks.forEach(c=>{if(c.checked)done++});
-document.getElementById('count').textContent=done+' dari 7 target selesai';
-document.getElementById('bar').style.width=(done/7*100)+'%';
-localStorage.setItem('fadliProgress',JSON.stringify([...checks].map(c=>c.checked)));
-}
-checks.forEach(c=>c.addEventListener('change',update));
-const saved=JSON.parse(localStorage.getItem('fadliProgress')||'[]');
-checks.forEach((c,i)=>c.checked=!!saved[i]);
-update();
-function resetTasks(){
-checks.forEach(c=>c.checked=false);
-update();
-}
-</script>
-
-</body>
-</html>
+const $=id=>document.getElementById(id),read=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},write=(k,v)=>localStorage.setItem(k,JSON.stringify(v));
+let logs=read('fl3_logs',[]),alarms=read('fl3_alarms',[]),fired={};
+const today=()=>{let d=new Date();return new Date(d.getTime()-d.getTimezoneOffset()*60000).toISOString().slice(0,10)};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+$('today').textContent=new Date().toLocaleDateString('id-ID',{weekday:'long',day:'numeric',month:'long',year:'numeric'});$('studyDate').value=today();
+function saveStudy(){let date=$('studyDate').value,subject=$('subject').value,topic=$('topic').value.trim(),duration=Number($('duration').value);if(!date||!topic||!duration||duration<1){alert('Isi tanggal, materi, dan durasi dengan benar.');return}logs.push({date,subject,topic,duration,note:$('note').value.trim()});write('fl3_logs',logs);$('topic').value='';$('duration').value='';$('note').value='';render()}
+function weekStart(s){let d=new Date(s+'T12:00:00');d.setDate(d.getDate()-((d.getDay()+6)%7));d.setHours(0,0,0,0);return d}
+function total(a){return a.reduce((n,x)=>n+Number(x.duration),0)/60}
+function render(){let now=today(),ws=weekStart(now),weekly=logs.filter(x=>new Date(x.date+'T12:00:00')>=ws&&x.date<=now),monthly=logs.filter(x=>x.date.slice(0,7)===now.slice(0,7));$('countLogs').textContent=logs.length;$('totalHours').textContent=total(logs).toFixed(1)+' jam';$('weekHours').textContent=total(weekly).toFixed(1)+' jam';$('monthHours').textContent=total(monthly).toFixed(1)+' jam';$('activeDays').textContent=new Set(weekly.map(x=>x.date)).size;
+let checks=[...document.querySelectorAll('#tasks input')],saved=read('fl3_tasks',[]);checks.forEach((c,i)=>c.checked=!!saved[i]);let done=checks.filter(c=>c.checked).length;$('goalPercent').textContent=Math.round(done/checks.length*100)+'%';$('taskCount').textContent=done+' dari '+checks.length+' target selesai';$('taskBar').style.width=done/checks.length*100+'%';checks.forEach(c=>{c.parentElement.classList.toggle('done',c.checked);c.onchange=()=>{write('fl3_tasks',checks.map(x=>x.checked));render()}});
+let subs=['Matematika','Fisika','Kimia','Elektronika','Bahasa Inggris','Informatika'],vals=subs.map(s=>total(logs.filter(x=>x.subject===s))),max=Math.max(1,...vals);$('subjectBars').innerHTML=subs.map((s,i)=>`<div class="subject-row"><span>${s}</span><div class="barbg"><div class="bar" style="width:${vals[i]/max*100}%"></div></div><b>${vals[i].toFixed(1)}j</b></div>`).join('');
+$('history').innerHTML=logs.slice().reverse().map((x,i)=>`<div class="item"><b>${esc(x.subject)} — ${esc(x.topic)}</b><small>${esc(x.date)} · ${x.duration} menit</small>${x.note?'<p>'+esc(x.note)+'</p>':''}<button class="danger" onclick="deleteLog(${logs.length-1-i})">Hapus</button></div>`).join('')||'<p class="muted">Belum ada catatan belajar.</p>'}
+function deleteLog(i){if(confirm('Hapus catatan ini?')){logs.splice(i,1);write('fl3_logs',logs);render()}}
+function resetTasks(){if(confirm('Reset target minggu ini?')){write('fl3_tasks',[]);render()}}
+function exportCSV(){let rows=[['Tanggal','Mata Pelajaran','Materi','Durasi menit','Catatan'],...logs.map(x=>[x.date,x.subject,x.topic,x.duration,x.note||''])],csv=rows.map(r=>r.map(v=>'"'+String(v).replace(/"/g,'""')+'"').join(',')).join('\r\n'),a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+csv],{type:'text/csv;charset=utf-8'}));a.download='rekap-belajar-fadli.csv';a.click();URL.revokeObjectURL(a.href)}
+function addAlarm(){let time=$('alarmTime').value,name=$('alarmName').value.trim()||'Waktunya belajar';if(!time){alert('Pilih waktu alarm.');return}alarms.push({id:Date.now(),time,name});write('fl3_alarms',alarms);$('alarmName').value='';renderAlarms()}
+function removeAlarm(id){alarms=alarms.filter(a=>a.id!==id);write('fl3_alarms',alarms);renderAlarms()}
+function renderAlarms(){$('alarmList').innerHTML=alarms.map(a=>`<div class="item"><b>${esc(a.time)} — ${esc(a.name)}</b><small>Pengingat harian</small><button class="danger" onclick="removeAlarm(${a.id})">Hapus</button></div>`).join('')||'<p class="muted">Belum ada alarm.</p>'}
+async function enableNotifications(){if(!('Notification'in window)){$('alarmStatus').textContent='Browser tidak mendukung notifikasi.';return}let p=await Notification.requestPermission();$('alarmStatus').textContent=p==='granted'?'Izin notifikasi diberikan.':'Izin notifikasi belum diberikan.'}
+function checkAlarms(){let d=new Date(),t=d.toTimeString().slice(0,5),day=today();alarms.forEach(a=>{if(a.time===t&&fired[a.id]!==day){fired[a.id]=day;if('Notification'in window&&Notification.permission==='granted')new Notification('Fadli Learning',{body:a.name});else alert('⏰ '+a.name)}})}
+setInterval(checkAlarms,10000);render();renderAlarms();
+</script></body></html>
