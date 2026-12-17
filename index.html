@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fadli Learning | Road to ITB</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f3f6fc;color:#172033}
+header{background:linear-gradient(135deg,#102d68,#2464c9);color:white;padding:30px 20px;border-radius:0 0 24px 24px}
+header small{color:#c8d9ff;letter-spacing:2px}
+header h1{font-size:30px;margin:12px 0}
+header p{color:#dce7ff}
+main{max-width:850px;margin:auto;padding:18px}
+.card{background:white;padding:18px;border-radius:16px;margin:15px 0;box-shadow:0 3px 12px #1720330b}
+h2{font-size:19px;margin-top:0}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.stat{background:#edf3ff;padding:15px;border-radius:12px}
+.stat strong{display:block;font-size:23px;color:#2457b8}
+table{width:100%;border-collapse:collapse;font-size:14px}
+td,th{text-align:left;padding:11px 7px;border-bottom:1px solid #e8edf5}
+th{color:#64748b}
+.subjects{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.subject{background:#edf3ff;padding:14px;border-radius:12px}
+.subject b{color:#2457b8}
+label{display:flex;gap:10px;margin:14px 0;align-items:center}
+input{width:18px;height:18px;accent-color:#16845b}
+.progress{height:10px;background:#e5eaf2;border-radius:20px;overflow:hidden}
+.bar{height:100%;width:0;background:#16845b;transition:.3s}
+button{padding:10px 15px;border:0;border-radius:9px;background:#2457b8;color:white}
+footer{text-align:center;color:#718096;padding:25px;font-size:13px}
+@media(max-width:500px){header h1{font-size:25px}.subjects{grid-template-columns:1fr}td,th{font-size:12px}}
+</style>
+</head>
+<body>
+
+<header>
+<small>PERSONAL LEARNING DASHBOARD</small>
+<h1>FADLI LEARNING</h1>
+<p>Road to ITB Teknik Elektro</p>
+<p><b>Belajar, Berkarya, Bermanfaat.</b></p>
+</header>
+
+<main>
+<section class="card">
+<h2>Selamat datang, Fadli!</h2>
+<p>Selamat datang di ruang belajar pribadimu. Gunakan waktu liburan untuk membangun fondasi ilmu menuju Teknik Elektro ITB.</p>
+<div class="stats">
+<div class="stat"><strong>01</strong>Target: ITB</div>
+<div class="stat"><strong>4</strong>Fokus pelajaran</div>
+</div>
+</section>
+
+<section class="card">
+<h2>Jadwal belajar harian</h2>
+<table>
+<tr><th>Waktu</th><th>Kegiatan</th></tr>
+<tr><td>05.30–06.00</td><td>Persiapan dan ibadah</td></tr>
+<tr><td>06.00–07.00</td><td>Pelajaran sesi 1</td></tr>
+<tr><td>07.00–07.30</td><td>Sarapan</td></tr>
+<tr><td>07.30–08.30</td><td>Pelajaran sesi 2</td></tr>
+<tr><td>08.30–09.00</td><td>Istirahat</td></tr>
+<tr><td>09.00–10.00</td><td>Pelajaran sesi 3</td></tr>
+<tr><td>10.00–10.30</td><td>Istirahat</td></tr>
+<tr><td>10.30–11.00</td><td>Latihan soal</td></tr>
+<tr><td>13.00–14.00</td><td>Praktik elektronika</td></tr>
+<tr><td>19.00–19.30</td><td>Mengulang materi</td></tr>
+</table>
+</section>
+
+<section class="card">
+<h2>Jadwal mingguan</h2>
+<table>
+<tr><th>Hari</th><th>Sesi 1</th><th>Sesi 2</th><th>Sesi 3</th></tr>
+<tr><td>Senin</td><td>Matematika</td><td>Fisika</td><td>Inggris</td></tr>
+<tr><td>Selasa</td><td>Matematika</td><td>Kimia</td><td>Elektronika</td></tr>
+<tr><td>Rabu</td><td>Fisika</td><td>Matematika</td><td>Informatika</td></tr>
+<tr><td>Kamis</td><td>Matematika</td><td>Fisika</td><td>Inggris</td></tr>
+<tr><td>Jumat</td><td>Kimia</td><td>Matematika</td><td>Elektronika</td></tr>
+<tr><td>Sabtu</td><td>Fisika</td><td>Latihan soal</td><td>Evaluasi</td></tr>
+<tr><td>Minggu</td><td colspan="3">Istirahat dan persiapan minggu baru</td></tr>
+</table>
+</section>
+
+<section class="card">
+<h2>Bidang pembelajaran</h2>
+<div class="subjects">
+<div class="subject">📐<br><b>Matematika</b><p>Aljabar, eksponen, akar, fungsi, trigonometri.</p></div>
+<div class="subject">⚛️<br><b>Fisika</b><p>Gerak, gaya, energi, listrik dan rangkaian.</p></div>
+<div class="subject">🧪<br><b>Kimia</b><p>Atom, unsur, tabel periodik, ikatan kimia.</p></div>
+<div class="subject">⚡<br><b>Elektronika</b><p>Resistor, kapasitor, Hukum Ohm dan multimeter.</p></div>
+</div>
+</section>
+
+<section class="card">
+<h2>Target mingguan</h2>
+<p id="count">0 dari 7 target selesai</p>
+<div class="progress"><div class="bar" id="bar"></div></div>
+<div id="tasks">
+<label><input type="checkbox"> Matematika: 15 soal</label>
+<label><input type="checkbox"> Fisika: 10 soal</label>
+<label><input type="checkbox"> Mempelajari satu materi Kimia</label>
+<label><input type="checkbox"> Mempelajari satu materi Elektronika</label>
+<label><input type="checkbox"> Membaca Bahasa Inggris dua kali</label>
+<label><input type="checkbox"> Memperbaiki soal yang salah</label>
+<label><input type="checkbox"> Evaluasi mingguan</label>
+</div>
+<button onclick="resetTasks()">Reset target</button>
+</section>
+
+<section class="card">
+<h2>Prinsip belajar</h2>
+<ul>
+<li>Utamakan memahami konsep.</li>
+<li>Latihan soal secara rutin.</li>
+<li>Catat materi yang belum dipahami.</li>
+<li>Jaga kesehatan dan waktu istirahat.</li>
+<li>Konsisten setiap hari.</li>
+</ul>
+</section>
+</main>
+
+<footer>
+FADLI LEARNING © 2026<br>
+Road to ITB Teknik Elektro
+</footer>
+
+<script>
+const checks=document.querySelectorAll('#tasks input');
+function update(){
+let done=0;
+checks.forEach(c=>{if(c.checked)done++});
+document.getElementById('count').textContent=done+' dari 7 target selesai';
+document.getElementById('bar').style.width=(done/7*100)+'%';
+localStorage.setItem('fadliProgress',JSON.stringify([...checks].map(c=>c.checked)));
+}
+checks.forEach(c=>c.addEventListener('change',update));
+const saved=JSON.parse(localStorage.getItem('fadliProgress')||'[]');
+checks.forEach((c,i)=>c.checked=!!saved[i]);
+update();
+function resetTasks(){
+checks.forEach(c=>c.checked=false);
+update();
+}
+</script>
+
+</body>
+</html>
